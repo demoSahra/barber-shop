@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="BLADE & NOISE — андеграундный барбершоп. Собери свой образ, выбери мастера и забронируй кресло.">
+  <title>BLADE & NOISE — андеграундный барбершоп</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Unbounded:wght@500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-mark" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 0 2 14h8l-1.5 10L22 9h-8.5L15 0z"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="icon-cut" viewBox="0 0 24 24"><path d="M8.2 9.2 20 21M14.4 14.4 20 9M8.2 14.8 20 3" fill="none" stroke="currentColor" stroke-width="1.65"/><circle cx="6" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="1.65"/><circle cx="6" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
+    <symbol id="icon-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+    <div class="shell header-layout">
+      <a class="brand" href="#top" aria-label="BLADE &amp; NOISE, в начало">
+        <span class="brand-mark"><svg aria-hidden="true"><use href="#icon-mark"/></svg></span>
+        <span>BLADE<span class="brand-amp"> &amp; </span>NOISE</span>
+      </a>
+      <nav aria-label="Навигация по сайту">
+        <a href="#constructor">Конструктор</a>
+        <a href="#crew">Мастера</a>
+      </nav>
+      <button class="button button-outline header-book" type="button" data-book><span>Записаться</span><svg aria-hidden="true"><use href="#icon-plus"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <figure class="hero-visual">
+          <img src="assets/hero.webp" alt="Барбер машинкой оформляет фейд в индустриальной студии" width="1536" height="1024" fetchpriority="high">
+          <svg class="photo-reticle" viewBox="0 0 48 48" aria-hidden="true"><path d="M0 16V0h16m16 0h16v16m0 16v16H32m-16 0H0V32m17-8h14m-7-7v14" fill="none" stroke="currentColor"/></svg>
+        </figure>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Андеграунд-барбершоп</p>
+          <h1 id="hero-title"><span>BLADE</span><span class="hero-accent">&amp; NOISE</span></h1>
+          <p class="hero-description">Чёткие срезы, тяжёлый звук. Стрижки, борода и горячее бритьё в ритме подвала.</p>
+          <button type="button" class="button button-lime magnetic" data-book><span>Занять кресло</span><svg aria-hidden="true"><use href="#icon-plus"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" role="region" aria-label="Услуги и загруженность">
+      <p class="visually-hidden">Фейд, оформление бороды, горячее бритьё.</p>
+      <p class="visually-hidden" id="chair-status" role="status">Проверяем кресла</p>
+      <div class="ticker-track" aria-hidden="true">
+        <div class="ticker-group">
+          <span class="ticker-star">✳</span><span>Фейд</span><span class="ticker-star">✳</span><span>Борода</span><span class="ticker-star">✳</span><span>Горячее бритьё</span><span class="ticker-star">✳</span><span class="ticker-status"><i></i><span data-chair-status>Проверяем кресла</span></span>
+        </div>
+        <div class="ticker-group">
+          <span class="ticker-star">✳</span><span>Фейд</span><span class="ticker-star">✳</span><span>Борода</span><span class="ticker-star">✳</span><span>Горячее бритьё</span><span class="ticker-star">✳</span><span class="ticker-status"><i></i><span data-chair-status>Проверяем кресла</span></span>
+        </div>
+        <div class="ticker-group">
+          <span class="ticker-star">✳</span><span>Фейд</span><span class="ticker-star">✳</span><span>Борода</span><span class="ticker-star">✳</span><span>Горячее бритьё</span><span class="ticker-star">✳</span><span class="ticker-status"><i></i><span data-chair-status>Проверяем кресла</span></span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section shell" id="constructor" aria-labelledby="constructor-title" data-reveal>
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Конструктор образа</p>
+        <h2 id="constructor-title">Собери свой <em>образ.</em></h2>
+        <p>Выбери услуги. Стоимость, длительность и мастер подберутся сразу.</p>
+      </div>
+      <div class="builder">
+        <form class="builder-controls" id="builder-controls" aria-label="Выбор услуг"></form>
+        <aside class="builder-summary" aria-labelledby="summary-title">
+          <div class="summary-label"><svg aria-hidden="true"><use href="#icon-cut"/></svg><h3 id="summary-title">Твоё комбо</h3></div>
+          <div class="summary-data" aria-live="polite" aria-atomic="true">
+            <ul id="summary-list"></ul>
+            <div class="summary-total"><strong id="summary-price"></strong><span id="summary-time"></span></div>
+            <div class="recommendation"><img id="summary-portrait" alt="" width="44" height="44"><div><span>Подойдёт мастер</span><strong id="summary-barber"></strong></div></div>
+          </div>
+          <button class="button button-lime summary-button" type="button" data-book="combo"><span>Записаться с этим комбо</span><svg aria-hidden="true"><use href="#icon-plus"/></svg></button>
+        </aside>
+      </div>
+      <noscript><p class="noscript">Для расчёта стоимости и записи включи JavaScript в браузере.</p></noscript>
+    </section>
+
+    <section class="crew-section" id="crew" aria-labelledby="crew-title">
+      <div class="shell section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Команда</p>
+          <h2 id="crew-title">Люди <em>за лезвием.</em></h2>
+          <p>У каждого свой почерк и свой трек на повторе.</p>
+        </div>
+        <div class="crew-grid" id="crew-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <a class="brand" href="#top" aria-label="BLADE &amp; NOISE, в начало"><span class="brand-mark"><svg aria-hidden="true"><use href="#icon-mark"/></svg></span><span>BLADE<span class="brand-amp"> &amp; </span>NOISE</span></a>
+      <p>Демо-барбершоп · Время по Москве</p>
+      <button class="button button-outline" type="button" data-book><span>Записаться</span><svg aria-hidden="true"><use href="#icon-plus"/></svg></button>
+    </div>
+  </footer>
+
+  <dialog class="booking-dialog" id="booking" aria-labelledby="booking-title">
+    <div class="drawer">
+      <header class="drawer-header">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Онлайн-запись</p>
+        <h2 id="booking-title" tabindex="-1">Занять кресло</h2>
+        <button class="icon-button close-drawer" type="button" aria-label="Закрыть панель"><svg aria-hidden="true"><use href="#icon-plus"/></svg></button>
+      </header>
+      <div class="drawer-body">
+        <form id="booking-form">
+          <p class="demo-note">Демо-запись. Бронь и расписание обновляются в этом браузере. Время московское.</p>
+          <div class="booking-combo" id="booking-combo"></div>
+          <label class="form-label" for="booking-barber">Мастер</label>
+          <div class="select-wrap"><select id="booking-barber" name="barber" required></select></div>
+          <fieldset class="booking-fieldset">
+            <legend>День</legend>
+            <div class="date-grid" id="booking-days"></div>
+          </fieldset>
+          <fieldset class="booking-fieldset">
+            <legend>Свободное время</legend>
+            <div class="slot-legend"><span>Занятые слоты зачёркнуты</span></div>
+            <div class="slot-grid" id="booking-slots"></div>
+            <p class="slot-empty" id="slot-empty" hidden></p>
+          </fieldset>
+          <label class="form-label" for="booking-name">Как тебя зовут</label>
+          <input id="booking-name" name="name" autocomplete="given-name" required maxlength="60" placeholder="Твоё имя">
+          <p id="booking-error" role="status" hidden></p>
+          <button class="button button-lime confirm-button" type="submit"><span>Подтвердить запись</span><svg aria-hidden="true"><use href="#icon-check"/></svg></button>
+        </form>
+        <section id="ticket" class="ticket" aria-labelledby="ticket-heading" hidden>
+          <div class="ticket-heading">
+            <span class="ticket-check"><svg aria-hidden="true"><use href="#icon-check"/></svg></span>
+            <div><p>Демо-запись подтверждена</p><h3 id="ticket-heading" tabindex="-1">Твой талон</h3></div>
+          </div>
+          <div class="ticket-details">
+            <div><span>Код брони</span><strong id="ticket-code"></strong></div>
+            <div><span>Гость</span><strong id="ticket-name"></strong></div>
+            <div><span>Когда</span><strong id="ticket-date"></strong></div>
+            <div><span>Мастер</span><strong id="ticket-barber"></strong></div>
+            <div><span>Услуги</span><strong id="ticket-services"></strong></div>
+            <div><span>К оплате</span><strong id="ticket-price"></strong></div>
+          </div>
+          <div class="ticket-stub"><canvas id="ticket-qr" width="116" height="116" role="img" aria-label="Декоративная QR-заглушка"></canvas><span>QR для демо-талона</span></div>
+          <button class="button button-lime" type="button" id="ticket-done"><span>Готово</span><svg aria-hidden="true"><use href="#icon-check"/></svg></button>
+        </section>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
